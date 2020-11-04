@@ -15,4 +15,8 @@ If the `action` starts with `create_podcast`:
 }
 ```
 
+If the `action` starts with `join_tribe`:
+* split on ":" (join_tribe:{TRIBE_UUID}:{TRIBE_HOST}
+* auto-join the tribe on signup
+
 https://github.com/stakwork/sphinx-android/blob/master/src/store/actions.ts
